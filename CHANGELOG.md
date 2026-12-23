@@ -4,7 +4,7 @@
 
 ### Patch Changes
 
-- ab02b48: Security: bump fast-uri from 3.1.8 to 3.1.9 and cross-spawn to 7.1.2 to clear their advisories. Also make `make release` stay local until the release is published, and bump prettier to 3.9.6, jest to 30.5.2 and setup-node to 7.2.0.
+- 887df9e: Security: bump fast-uri from 3.1.8 to 3.1.9 and cross-spawn to 7.1.2 to clear their advisories. Also make `make release` stay local until the release is published, and bump prettier to 3.9.6, jest to 30.5.2 and setup-node to 7.2.0.
 
 ## 1.2.3
 
