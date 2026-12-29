@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.5
+
+### Patch Changes
+
+- Bump @typescript-eslint/parser to 8.72.1.
+
 ## 1.2.4
 
 ### Patch Changes
