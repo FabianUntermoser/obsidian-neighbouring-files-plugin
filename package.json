@@ -14,6 +14,11 @@
 	"keywords": [],
 	"author": "",
 	"license": "MIT",
+	"overrides": {
+		"glob": "^14.0.6",
+		"minimatch": "^11.0.8",
+		"moment": "^2.31.0"
+	},
 	"devDependencies": {
 		"@changesets/cli": "^2.31.0",
 		"@types/jest": "^30.0.0",
